@@ -1,0 +1,11 @@
+{
+  "cas": "124-04-9",
+  "name": "Adipic acid",
+  "formula": "C6H10O4",
+  "molgod_url": "https://molgod.org/molecule/124-04-9/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24282549",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AAdipic_acid-3D-molecular-model-engraved-CAS-124-04-9.stl",
+  "pubchem_cid": 196,
+  "sha256": "2c0f6e267c400fb86b3cb524b68dc24d3447079e52aa1409ebec80525d607f38",
+  "license": "CC-BY-SA-4.0"
+}

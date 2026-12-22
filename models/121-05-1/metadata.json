@@ -1,0 +1,11 @@
+{
+  "cas": "121-05-1",
+  "name": "1,2-Ethanediamine, N1,N1-bis(1-methylethyl)",
+  "formula": "C8H20N2",
+  "molgod_url": "https://molgod.org/molecule/121-05-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24282516",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1%2C2-Ethanediamine%2C_N1%2CN1-bis%281-methylethyl%29-3D-molecular-model-engraved-CAS-121-05-1.stl",
+  "pubchem_cid": 8459,
+  "sha256": "f8d2500b276de04bd462d99a8d2414058770d06764535bc41da0ed8f5a454c64",
+  "license": "CC-BY-SA-4.0"
+}

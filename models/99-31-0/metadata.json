@@ -1,0 +1,11 @@
+{
+  "cas": "99-31-0",
+  "name": "5-Aminoisophthalic acid",
+  "formula": "C8H7NO4",
+  "molgod_url": "https://molgod.org/molecule/99-31-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24282487",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A5-Aminoisophthalic_acid-3D-molecular-model-engraved-CAS-99-31-0.stl",
+  "pubchem_cid": 66833,
+  "sha256": "9c6563d795704bbc93b0f0120a7c9c85745ebab8ed9b4779a57888e214d4e209",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "141-43-5",
+  "name": "Ethanolamine",
+  "formula": "C2H7NO",
+  "molgod_url": "https://molgod.org/molecule/141-43-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24083154",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AEthanolamine-3D-molecular-model-engraved-CAS-141-43-5.stl",
+  "pubchem_cid": 700,
+  "sha256": "6fde74d188a1feca6ab88961bec8bc38ea079ba804ff260ecd006931af0135d5",
+  "license": "CC-BY-SA-4.0"
+}

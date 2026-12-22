@@ -1,0 +1,11 @@
+{
+  "cas": "107-96-0",
+  "name": "3-Mercaptopropionic Acid",
+  "formula": "C3H6O2S",
+  "molgod_url": "https://molgod.org/molecule/107-96-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24071960",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A3-Mercaptopropionic_Acid-3D-molecular-model-engraved-CAS-107-96-0.stl",
+  "pubchem_cid": 6514,
+  "sha256": "59839bba59ffe4e57e6ea5baeb4513d8554c78de31b422ecaca8cb1d236c9947",
+  "license": "CC-BY-SA-4.0"
+}

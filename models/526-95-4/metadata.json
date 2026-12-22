@@ -1,0 +1,11 @@
+{
+  "cas": "526-95-4",
+  "name": "Gluconic Acid",
+  "formula": "C6H12O7",
+  "molgod_url": "https://molgod.org/molecule/526-95-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24126174",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AGluconic_Acid-3D-molecular-model-engraved-CAS-526-95-4.stl",
+  "pubchem_cid": 10690,
+  "sha256": "add469d687f41c54339f035be5ad8ba35e520af1c653703b8cdafd8f96586fd8",
+  "license": "CC-BY-SA-4.0"
+}

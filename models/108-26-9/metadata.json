@@ -1,0 +1,11 @@
+{
+  "cas": "108-26-9",
+  "name": "3-Methyl-2-pyrazolin-5-one",
+  "formula": "C4H6N2O",
+  "molgod_url": "https://molgod.org/molecule/108-26-9/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24083101",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A3-Methyl-2-pyrazolin-5-one-3D-molecular-model-engraved-CAS-108-26-9.stl",
+  "pubchem_cid": 7920,
+  "sha256": "2e387afce1dc77d3b16b909c3d17f5e929ca27dc496f5d8ac99afc71edd5b185",
+  "license": "CC-BY-SA-4.0"
+}

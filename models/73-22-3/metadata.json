@@ -1,0 +1,11 @@
+{
+  "cas": "73-22-3",
+  "name": "L-tryptophan zwitterion",
+  "formula": "C11H12N2O2",
+  "molgod_url": "https://molgod.org/molecule/73-22-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24186507",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AL-tryptophan_zwitterion-3D-molecular-model-engraved-CAS-73-22-3.stl",
+  "pubchem_cid": 6305,
+  "sha256": "32d6d303e74302fa762e405df6c49aed3f3c1875841dae98fca7afb379591294",
+  "license": "CC-BY-SA-4.0"
+}

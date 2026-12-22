@@ -1,0 +1,11 @@
+{
+  "cas": "1633-83-6",
+  "name": "1,4-Butane sultone",
+  "formula": "C4H8O3S",
+  "molgod_url": "https://molgod.org/molecule/1633-83-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24239033",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1%2C4-Butane_sultone-3D-molecular-model-engraved-CAS-1633-83-6.stl",
+  "pubchem_cid": 15411,
+  "sha256": "bcefe583702d40326aa570be818038485bc893927ae3f49235c16d81181fd7e7",
+  "license": "CC-BY-SA-4.0"
+}

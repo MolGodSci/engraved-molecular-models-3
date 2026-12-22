@@ -1,0 +1,11 @@
+{
+  "cas": "766-49-4",
+  "name": "1-Ethynyl-2-fluorobenzene",
+  "formula": "C8H5F",
+  "molgod_url": "https://molgod.org/molecule/766-49-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24211499",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1-Ethynyl-2-fluorobenzene-3D-molecular-model-engraved-CAS-766-49-4.stl",
+  "pubchem_cid": 643358,
+  "sha256": "3ed948856fe479e62101f2a75bbb4797f67a8e6156ddc1d3ec4ffef416bf1a76",
+  "license": "CC-BY-SA-4.0"
+}

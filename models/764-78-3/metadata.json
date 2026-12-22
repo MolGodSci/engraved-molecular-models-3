@@ -1,0 +1,11 @@
+{
+  "cas": "764-78-3",
+  "name": "1,1'-(1,2-Ethanediylbis(oxy))bis(ethene)",
+  "formula": "C6H10O2",
+  "molgod_url": "https://molgod.org/molecule/764-78-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24239039",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1%2C1%27-%281%2C2-Ethanediylbis%28oxy%29%29bis%28ethene%29-3D-molecular-model-engraved-CAS-764-78-3.stl",
+  "pubchem_cid": 136586,
+  "sha256": "15726aff00282d895d5ca17d9863e07d1ae1c1f16b5f5660816fd8df3aa0d704",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "64-17-5",
+  "name": "Ethanol",
+  "formula": "C2H6O",
+  "molgod_url": "https://molgod.org/molecule/64-17-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23838137",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AEthanol-3D-molecular-model-engraved-CAS-64-17-5.stl",
+  "pubchem_cid": 702,
+  "sha256": "84d74939cdfa8e682a9ac0fe646c5f4247f0db642c4186ea52f7ee8c089f24cc",
+  "license": "CC-BY-SA-4.0"
+}

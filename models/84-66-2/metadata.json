@@ -1,0 +1,11 @@
+{
+  "cas": "84-66-2",
+  "name": "Diethyl Phthalate",
+  "formula": "C12H14O4",
+  "molgod_url": "https://molgod.org/molecule/84-66-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24082943",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADiethyl_Phthalate-3D-molecular-model-engraved-CAS-84-66-2.stl",
+  "pubchem_cid": 6781,
+  "sha256": "bd0b5372afc335c9556144b2972b0f08e4473b82de7808de14373a7c81bf07f1",
+  "license": "CC-BY-SA-4.0"
+}

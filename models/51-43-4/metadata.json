@@ -1,0 +1,11 @@
+{
+  "cas": "51-43-4",
+  "name": "Epinephrine",
+  "formula": "C9H13NO3",
+  "molgod_url": "https://molgod.org/molecule/51-43-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23718820",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AEpinephrine-3D-molecular-model-engraved-CAS-51-43-4.stl",
+  "pubchem_cid": 5816,
+  "sha256": "e1567c7662b9f5d7c564e4f55edfa6de318f617e7dbf06a39f7f710446622268",
+  "license": "CC-BY-SA-4.0"
+}

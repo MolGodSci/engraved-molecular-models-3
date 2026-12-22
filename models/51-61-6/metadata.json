@@ -1,0 +1,11 @@
+{
+  "cas": "51-61-6",
+  "name": "Dopamine",
+  "formula": "C8H11NO2",
+  "molgod_url": "https://molgod.org/molecule/51-61-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23718851",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADopamine-3D-molecular-model-engraved-CAS-51-61-6.stl",
+  "pubchem_cid": 681,
+  "sha256": "ee5a684bd98a3581693544b886de8d32ee224acc7d4b1f0a7c9a0cd25dca7d53",
+  "license": "CC-BY-SA-4.0"
+}

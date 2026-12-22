@@ -1,0 +1,11 @@
+{
+  "cas": "105-45-3",
+  "name": "Methyl acetoacetate",
+  "formula": "C5H8O3",
+  "molgod_url": "https://molgod.org/molecule/105-45-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24438030",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMethyl_acetoacetate-3D-molecular-model-engraved-CAS-105-45-3.stl",
+  "pubchem_cid": 7757,
+  "sha256": "9c01717ed3dd911eb332bd8daef9c379dbaa314862679aa1f820f961c552bbd6",
+  "license": "CC-BY-SA-4.0"
+}

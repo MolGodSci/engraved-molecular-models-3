@@ -1,0 +1,11 @@
+{
+  "cas": "10025-87-3",
+  "name": "Phosphorus oxychloride",
+  "formula": "Cl3OP",
+  "molgod_url": "https://molgod.org/molecule/10025-87-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24437094",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3APhosphorus_oxychloride-3D-molecular-model-engraved-CAS-10025-87-3.stl",
+  "pubchem_cid": 24813,
+  "sha256": "30647a7a20cfc34746f562361fdc2dc85d2256f6befe41c9afb7c76e07ddb637",
+  "license": "CC-BY-SA-4.0"
+}

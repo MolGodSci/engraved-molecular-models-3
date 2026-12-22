@@ -1,0 +1,11 @@
+{
+  "cas": "74-79-3",
+  "name": "L-Arginine",
+  "formula": "C6H14N4O2",
+  "molgod_url": "https://molgod.org/molecule/74-79-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24398446",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AL-Arginine-3D-molecular-model-engraved-CAS-74-79-3.stl",
+  "pubchem_cid": 6322,
+  "sha256": "53c609ee261cfc2e8dbbd82b01a962cd6eedf6fc05ec962d7fc23db2a08320f8",
+  "license": "CC-BY-SA-4.0"
+}

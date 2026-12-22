@@ -1,0 +1,11 @@
+{
+  "cas": "208-96-8",
+  "name": "Acenaphthylene",
+  "formula": "C12H8",
+  "molgod_url": "https://molgod.org/molecule/208-96-8/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24398652",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AAcenaphthylene-3D-molecular-model-engraved-CAS-208-96-8.stl",
+  "pubchem_cid": 9161,
+  "sha256": "9f3a3b7213dd849bac525f3f6d988cb5a1e6221a798da6726b8c708888848b4e",
+  "license": "CC-BY-SA-4.0"
+}

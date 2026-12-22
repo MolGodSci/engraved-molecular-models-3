@@ -1,0 +1,11 @@
+{
+  "cas": "513-35-9",
+  "name": "2-Methyl-2-butene",
+  "formula": "C5H10",
+  "molgod_url": "https://molgod.org/molecule/513-35-9/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24396843",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Methyl-2-butene-3D-molecular-model-engraved-CAS-513-35-9.stl",
+  "pubchem_cid": 10553,
+  "sha256": "b7c1cde969c2f39697fb394dedc9075b4ccbd29cbb484e546bf48d94211af64c",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "110-71-4",
+  "name": "1,2-Dimethoxyethane",
+  "formula": "C4H10O2",
+  "molgod_url": "https://molgod.org/molecule/110-71-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24125592",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1%2C2-Dimethoxyethane-3D-molecular-model-engraved-CAS-110-71-4.stl",
+  "pubchem_cid": 8071,
+  "sha256": "c5ca73cb53fb3d654cbf107228607a62b90b7c243e44d4e88c7b4c25744ff57c",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "134-85-0",
+  "name": "4-Chlorobenzophenone",
+  "formula": "C13H9ClO",
+  "molgod_url": "https://molgod.org/molecule/134-85-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24329358",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A4-Chlorobenzophenone-3D-molecular-model-engraved-CAS-134-85-0.stl",
+  "pubchem_cid": 8653,
+  "sha256": "04301acbfb603ab3e1bcea730fe7f612bc733b2ad02ddac2ac23dcb31e141768",
+  "license": "CC-BY-SA-4.0"
+}

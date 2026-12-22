@@ -1,0 +1,11 @@
+{
+  "cas": "50910-55-9",
+  "name": "2-Amino-3,5-dibromobenzaldehyde",
+  "formula": "C7H5Br2NO",
+  "molgod_url": "https://molgod.org/molecule/50910-55-9/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24329362",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Amino-3%2C5-dibromobenzaldehyde-3D-molecular-model-engraved-CAS-50910-55-9.stl",
+  "pubchem_cid": 688305,
+  "sha256": "5a3f7067ef98c25ab16c93aafc2d34b643c0262d877f4c318ea8bd7e7526f81e",
+  "license": "CC-BY-SA-4.0"
+}

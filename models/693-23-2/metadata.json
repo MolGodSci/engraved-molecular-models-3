@@ -1,0 +1,11 @@
+{
+  "cas": "693-23-2",
+  "name": "Dodecanedioic Acid",
+  "formula": "C12H22O4",
+  "molgod_url": "https://molgod.org/molecule/693-23-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24239044",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADodecanedioic_Acid-3D-molecular-model-engraved-CAS-693-23-2.stl",
+  "pubchem_cid": 12736,
+  "sha256": "cd48decf9819058e7ec8d1f4a76daba52e1c55e4602d77a4b6338ac7b15e189d",
+  "license": "CC-BY-SA-4.0"
+}

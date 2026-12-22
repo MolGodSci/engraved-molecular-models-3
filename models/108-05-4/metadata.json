@@ -1,0 +1,11 @@
+{
+  "cas": "108-05-4",
+  "name": "Vinyl Acetate",
+  "formula": "C4H6O2",
+  "molgod_url": "https://molgod.org/molecule/108-05-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24269578",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AVinyl_Acetate-3D-molecular-model-engraved-CAS-108-05-4.stl",
+  "pubchem_cid": 7904,
+  "sha256": "f638b3c414830435ce19c564fc5d89e990f77978008303f59f7a56ef955d8657",
+  "license": "CC-BY-SA-4.0"
+}

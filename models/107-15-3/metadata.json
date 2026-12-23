@@ -1,0 +1,11 @@
+{
+  "cas": "107-15-3",
+  "name": "Ethylenediamine",
+  "formula": "C2H8N2",
+  "molgod_url": "https://molgod.org/molecule/107-15-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24550116",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AEthylenediamine-3D-molecular-model-engraved-CAS-107-15-3.stl",
+  "pubchem_cid": 3301,
+  "sha256": "4ba8a3b0d886fd19743a4a3069ef1b97a6fd6d545bc3746bc229b7dc8bfc7d62",
+  "license": "CC-BY-SA-4.0"
+}

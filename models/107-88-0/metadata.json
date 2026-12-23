@@ -1,0 +1,11 @@
+{
+  "cas": "107-88-0",
+  "name": "1,3-Butanediol",
+  "formula": "C4H10O2",
+  "molgod_url": "https://molgod.org/molecule/107-88-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24534195",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1%2C3-Butanediol-3D-molecular-model-engraved-CAS-107-88-0.stl",
+  "pubchem_cid": 7896,
+  "sha256": "3c1fdfaf3bf873f8623e55d8ee4a060f2ee491cae57811b9febfc517fc15afe9",
+  "license": "CC-BY-SA-4.0"
+}

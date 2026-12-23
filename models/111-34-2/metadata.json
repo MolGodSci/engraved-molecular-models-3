@@ -1,0 +1,11 @@
+{
+  "cas": "111-34-2",
+  "name": "Butyl vinyl ether",
+  "formula": "C6H12O",
+  "molgod_url": "https://molgod.org/molecule/111-34-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24644035",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AButyl_vinyl_ether-3D-molecular-model-engraved-CAS-111-34-2.stl",
+  "pubchem_cid": 8108,
+  "sha256": "e73a2efa0e8603bb0a6e58a45127846fbf0a9fa4129a93af4280289f1e64b978",
+  "license": "CC-BY-SA-4.0"
+}

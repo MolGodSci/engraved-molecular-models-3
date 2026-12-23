@@ -1,0 +1,11 @@
+{
+  "cas": "108-10-1",
+  "name": "Methyl Isobutyl Ketone",
+  "formula": "C6H12O",
+  "molgod_url": "https://molgod.org/molecule/108-10-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24534147",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMethyl_Isobutyl_Ketone-3D-molecular-model-engraved-CAS-108-10-1.stl",
+  "pubchem_cid": 7909,
+  "sha256": "980642bd1373443303e06f31d0ad6c84b8c1d521af2bc2da14ace90a158343b2",
+  "license": "CC-BY-SA-4.0"
+}

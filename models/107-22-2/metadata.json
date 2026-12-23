@@ -1,0 +1,11 @@
+{
+  "cas": "107-22-2",
+  "name": "Glyoxal",
+  "formula": "C2H2O2",
+  "molgod_url": "https://molgod.org/molecule/107-22-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24534291",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AGlyoxal-3D-molecular-model-engraved-CAS-107-22-2.stl",
+  "pubchem_cid": 7860,
+  "sha256": "0e5e8a45961c4f1edfe7ef1ffcd279cb6020e68c542beac4cdec0d4732e05083",
+  "license": "CC-BY-SA-4.0"
+}

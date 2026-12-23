@@ -1,0 +1,11 @@
+{
+  "cas": "1071-83-6",
+  "name": "Glyphosate",
+  "formula": "C3H8NO5P",
+  "molgod_url": "https://molgod.org/molecule/1071-83-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24534226",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AGlyphosate-3D-molecular-model-engraved-CAS-1071-83-6.stl",
+  "pubchem_cid": 3496,
+  "sha256": "3a0288fe607dc12b794b7cec96332b533d24f886b399310464f8a01e3ec78bd3",
+  "license": "CC-BY-SA-4.0"
+}

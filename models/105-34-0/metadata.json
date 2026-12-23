@@ -1,0 +1,11 @@
+{
+  "cas": "105-34-0",
+  "name": "Methyl cyanoacetate",
+  "formula": "C4H5NO2",
+  "molgod_url": "https://molgod.org/molecule/105-34-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24438044",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMethyl_cyanoacetate-3D-molecular-model-engraved-CAS-105-34-0.stl",
+  "pubchem_cid": 7747,
+  "sha256": "d55bd9363973cfda6377cded3fab0b4b98cc328594d123dcd0506ed72b0a22ce",
+  "license": "CC-BY-SA-4.0"
+}

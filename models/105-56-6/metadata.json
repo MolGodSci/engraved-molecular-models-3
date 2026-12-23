@@ -1,0 +1,11 @@
+{
+  "cas": "105-56-6",
+  "name": "Ethyl cyanoacetate",
+  "formula": "C5H7NO2",
+  "molgod_url": "https://molgod.org/molecule/105-56-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24437084",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AEthyl_cyanoacetate-3D-molecular-model-engraved-CAS-105-56-6.stl",
+  "pubchem_cid": 7764,
+  "sha256": "8f448743f9c60197cced4b89d1d02fc678701888ceb4a183d41148f5a1ae9cc8",
+  "license": "CC-BY-SA-4.0"
+}

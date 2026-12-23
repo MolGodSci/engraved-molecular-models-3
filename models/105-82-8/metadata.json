@@ -1,0 +1,11 @@
+{
+  "cas": "105-82-8",
+  "name": "1,1-Dipropoxyethane",
+  "formula": "C8H18O2",
+  "molgod_url": "https://molgod.org/molecule/105-82-8/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24489402",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1%2C1-Dipropoxyethane-3D-molecular-model-engraved-CAS-105-82-8.stl",
+  "pubchem_cid": 66929,
+  "sha256": "e48ecea8d6f4e6096dd9a8edce476587969273afce7ec34a02225d42081e250f",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "116632-41-8",
+  "name": "2-Chloro-5-iodotoluene",
+  "formula": "C7H6ClI",
+  "molgod_url": "https://molgod.org/molecule/116632-41-8/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24667819",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Chloro-5-iodotoluene-3D-molecular-model-engraved-CAS-116632-41-8.stl",
+  "pubchem_cid": 4200996,
+  "sha256": "93f196fce77b042d87bf4d01c16187ada7447249679dd01670cd89b5461f5a12",
+  "license": "CC-BY-SA-4.0"
+}

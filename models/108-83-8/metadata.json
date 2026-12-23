@@ -1,0 +1,11 @@
+{
+  "cas": "108-83-8",
+  "name": "Isobutyl ketone",
+  "formula": "C9H18O",
+  "molgod_url": "https://molgod.org/molecule/108-83-8/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24672692",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AIsobutyl_ketone-3D-molecular-model-engraved-CAS-108-83-8.stl",
+  "pubchem_cid": 7958,
+  "sha256": "27f00e47e832bbbf76dc992afa3d22d150a38be1b9a6505a74c05abb2ac6f239",
+  "license": "CC-BY-SA-4.0"
+}

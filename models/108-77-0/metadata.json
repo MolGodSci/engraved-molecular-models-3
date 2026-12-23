@@ -1,0 +1,11 @@
+{
+  "cas": "108-77-0",
+  "name": "Cyanuric chloride",
+  "formula": "C3Cl3N3",
+  "molgod_url": "https://molgod.org/molecule/108-77-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24644429",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ACyanuric_chloride-3D-molecular-model-engraved-CAS-108-77-0.stl",
+  "pubchem_cid": 7954,
+  "sha256": "856ca57e565d188b951423864b7ee9571baf25a75f39f622a9965da1457d628d",
+  "license": "CC-BY-SA-4.0"
+}

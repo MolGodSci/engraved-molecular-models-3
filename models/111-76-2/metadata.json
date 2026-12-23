@@ -1,0 +1,11 @@
+{
+  "cas": "111-76-2",
+  "name": "2-Butoxyethanol",
+  "formula": "C6H14O2",
+  "molgod_url": "https://molgod.org/molecule/111-76-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24644360",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Butoxyethanol-3D-molecular-model-engraved-CAS-111-76-2.stl",
+  "pubchem_cid": 8133,
+  "sha256": "d1a2dbd7f10b4d53d6a9eaa64fc07d11edcf538fceb531f9877506f4bf96f1ee",
+  "license": "CC-BY-SA-4.0"
+}

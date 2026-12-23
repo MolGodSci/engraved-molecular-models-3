@@ -1,0 +1,11 @@
+{
+  "cas": "108-87-2",
+  "name": "Methylcyclohexane",
+  "formula": "C7H14",
+  "molgod_url": "https://molgod.org/molecule/108-87-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24644148",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMethylcyclohexane-3D-molecular-model-engraved-CAS-108-87-2.stl",
+  "pubchem_cid": 7962,
+  "sha256": "7a308314f4f6446381f8d3266337b16003c23cd5275c00a4e5cbb0a2041c1d8e",
+  "license": "CC-BY-SA-4.0"
+}

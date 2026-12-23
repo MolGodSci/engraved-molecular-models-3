@@ -1,0 +1,11 @@
+{
+  "cas": "110-15-6",
+  "name": "Succinic acid",
+  "formula": "C4H6O4",
+  "molgod_url": "https://molgod.org/molecule/110-15-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24708493",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASuccinic_acid-3D-molecular-model-engraved-CAS-110-15-6.stl",
+  "pubchem_cid": 1110,
+  "sha256": "286a1de8bc8b7ee6a889cacf45ea0e4c7a10b1a4155b148c6ee613d414ec9fb2",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "109-92-2",
+  "name": "Ethyl vinyl ether",
+  "formula": "C4H8O",
+  "molgod_url": "https://molgod.org/molecule/109-92-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24680363",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AEthyl_vinyl_ether-3D-molecular-model-engraved-CAS-109-92-2.stl",
+  "pubchem_cid": 8023,
+  "sha256": "060fd7329c150baa701253697b2c6cba33cd9b192bebdbbd1aacdd70112a9751",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "106-44-5",
+  "name": "P-Cresol",
+  "formula": "C7H8O",
+  "molgod_url": "https://molgod.org/molecule/106-44-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24493482",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AP-Cresol-3D-molecular-model-engraved-CAS-106-44-5.stl",
+  "pubchem_cid": 2879,
+  "sha256": "71b2d6084ff581b98c87dd4749b23af6c509d9a838fbb0fcca4895744a66114b",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "106447-97-6",
+  "name": "2-Amino-4-(trifluoromethyl)pyridine",
+  "formula": "C6H5F3N2",
+  "molgod_url": "https://molgod.org/molecule/106447-97-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24493764",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Amino-4-%28trifluoromethyl%29pyridine-3D-molecular-model-engraved-CAS-106447-97-6.stl",
+  "pubchem_cid": 2778315,
+  "sha256": "c60106eb0b1347386f7f8f420c3106742523c91b94d642f6277e46b8b3e89e0b",
+  "license": "CC-BY-SA-4.0"
+}

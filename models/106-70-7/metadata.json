@@ -1,0 +1,11 @@
+{
+  "cas": "106-70-7",
+  "name": "Methyl hexanoate",
+  "formula": "C7H14O2",
+  "molgod_url": "https://molgod.org/molecule/106-70-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24489430",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMethyl_hexanoate-3D-molecular-model-engraved-CAS-106-70-7.stl",
+  "pubchem_cid": 7824,
+  "sha256": "572e11323476c9bfe3cae914986a930c775ee8e26add3729532faf09d3083dba",
+  "license": "CC-BY-SA-4.0"
+}
